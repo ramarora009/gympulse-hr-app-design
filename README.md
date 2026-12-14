@@ -14,7 +14,11 @@ This is a conceptual design based on a small survey of four respondents. The app
 
 ## Report
 
-[Open the original report](https://ramarora09.com/documents/GymPulse_HR_App_Design.pdf).
+[Open the report in this repository](documents/GymPulse_HR_App_Design.pdf) · [Portfolio copy](https://ramarora09.com/documents/GymPulse_HR_App_Design.pdf).
+
+## Project preview
+
+![Low-fidelity wireframes of four GymPulse screens: admin dashboard, employee home, shift management and performance review](assets/projects/gympulse-wireframes.png)
 
 ## Portfolio and attribution
 
